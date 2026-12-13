@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=42" },
+  { "name": "2-campaign.jpg", "query": "?shot=campaign&seed=42" },
+  { "name": "3-boss.jpg", "query": "?shot=boss&seed=42" },
+  { "name": "4-victory.jpg", "query": "?shot=victory&seed=42" }
+]
